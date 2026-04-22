@@ -1,0 +1,103 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-04-22T11:27:07.448Z",
+  "__export_source": "backend-aula",
+  "resources": [
+    {
+      "_id": "wrk_backend",
+      "_type": "workspace",
+      "name": "Backend Aula"
+    },
+    {
+      "_id": "fld_loja",
+      "_type": "request_group",
+      "parentId": "wrk_backend",
+      "name": "loja"
+    },
+    {
+      "_id": "fld_produtos",
+      "_type": "request_group",
+      "parentId": "fld_loja",
+      "name": "produtos"
+    },
+    {
+      "_id": "req_produtos_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_produtos",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/produtos/listar"
+    },
+    {
+      "_id": "req_produtos_GET_ID",
+      "_type": "request",
+      "parentId": "fld_produtos",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/produtos/buscar/:id"
+    },
+    {
+      "_id": "req_produtos_POST",
+      "_type": "request",
+      "parentId": "fld_produtos",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/produtos/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"string\",\n  \"categoria\": \"string\",\n  \"preco\": null,\n  \"imagem\": \"string\",\n  \"marca\": \"string\"\n}"
+      }
+    },
+    {
+      "_id": "req_produtos_PUT",
+      "_type": "request",
+      "parentId": "fld_produtos",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/produtos/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"string\",\n  \"categoria\": \"string\",\n  \"preco\": null,\n  \"imagem\": \"string\",\n  \"marca\": \"string\"\n}"
+      }
+    },
+    {
+      "_id": "req_produtos_DELETE",
+      "_type": "request",
+      "parentId": "fld_produtos",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/produtos/excluir/:id"
+    }
+  ]
+}
